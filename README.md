@@ -1,5 +1,5 @@
 ### Usage:
-  ./lab3_parallel <mode> <input> <output> [options...]
+  ./lab3_parallel mode input output [options...]
 
 ### Modes:
   upper                      - uppercase text
