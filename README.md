@@ -10,3 +10,6 @@
 ### Common options:
   --chunk <N>   chunk size in bytes (default 65536)
   --workers <N> number of worker threads
+
+### Test preparation
+dd if=/dev/urandom of=data.txt bs=1K count=50
